@@ -9,7 +9,7 @@
 [![IEEE](https://img.shields.io/badge/IEEE-Accepted-00629B.svg)](#academic-citation)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
 [![C++](https://img.shields.io/badge/C%2B%2B-17-00599C.svg)](https://isocpp.org/)
-[![License](https://img.shields.io/badge/License-TBD-lightgrey.svg)](#license)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 
 </div>
 

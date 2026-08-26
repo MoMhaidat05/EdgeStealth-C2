@@ -246,17 +246,21 @@ Associated artifact: EdgeStealth-C2, research proof-of-concept C2 framework.
 ### BibTeX Placeholder
 
 ```bibtex
-@inproceedings{almusa2026stealth,
-  author    = {Al Musa, Mohammad and Altaharwa, Ismail},
-  title     = {Stealth at the Edge: A High-Throughput, ML-Resistant DNS Covert Channel via Direct UDP and Algorithmic Phonotactics},
-  booktitle = {2026 IEEE Jordan Conference on Applied Electrical Engineering and Computing Technologies (AEECT)},
-  year      = {2026},
-  publisher = {IEEE},
-  url       = {https://ieeexplore.ieee.org/document/11657883}
+@INPROCEEDINGS{11657883,
+  author={Al Musa, Mohammad and Altaharwa, Ismail},
+  booktitle={2026 IEEE Jordan Conference on Applied Electrical Engineering and Computing Technologies (AEECT)}, 
+  title={Stealth at the Edge: A High-Throughput, ML-Resistant DNS Covert Channel via Direct UDP and Algorithmic Phonotactics}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={291-296},
+  keywords={Tunneling;Labeling;Modeling;Encoding;Payloads;Printing;Information rates;Throughput;Poles and zeros;Tagging;DNS Tunneling;Covert Channels;Network Security;Direct UDP;Algorithmic Steganography;Machine Learning Evasion},
+  doi={10.1109/AEECT69724.2026.11657883}
 }
 
+
 @software{edgeStealthC2Artifact2026,
-  author  = {Al Musa, Mohammad and Al Taharwa, Ismail},
+  author  = {Al Musa, Mohammad and Altaharwa, Ismail},
   title   = {EdgeStealth-C2: A Research Proof-of-Concept for Stealth at The Edge},
   year    = {2026},
   url     = {https://github.com/MoMhaidat05/EdgeStealth-C2},

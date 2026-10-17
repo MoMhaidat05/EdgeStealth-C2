@@ -239,8 +239,7 @@ If you use EdgeStealth-C2 in academic work, evaluations, derivative research, or
 ### Plain-Text Citation
 
 ```text
-M. Al Musa and I. Al Taharwa, "Stealth at The Edge," accepted for publication at the IEEE AEECT 2026, 2026.
-Associated artifact: EdgeStealth-C2, research proof-of-concept C2 framework.
+M. A. Musa and I. Altaharwa, "Stealth at the Edge: A High-Throughput, ML-Resistant DNS Covert Channel via Direct UDP and Algorithmic Phonotactics," 2026 IEEE Jordan Conference on Applied Electrical Engineering and Computing Technologies (AEECT), Amman, Jordan, 2026, pp. 291-296, doi: 10.1109/AEECT69724.2026.11657883. keywords: {Tunneling;Labeling;Modeling;Encoding;Payloads;Printing;Information rates;Throughput;Poles and zeros;Tagging;DNS Tunneling;Covert Channels;Network Security;Direct UDP;Algorithmic Steganography;Machine Learning Evasion},
 ```
 
 ### BibTeX Placeholder
@@ -255,8 +254,8 @@ Associated artifact: EdgeStealth-C2, research proof-of-concept C2 framework.
   number={},
   pages={291-296},
   keywords={Tunneling;Labeling;Modeling;Encoding;Payloads;Printing;Information rates;Throughput;Poles and zeros;Tagging;DNS Tunneling;Covert Channels;Network Security;Direct UDP;Algorithmic Steganography;Machine Learning Evasion},
-  doi={10.1109/AEECT69724.2026.11657883}
-}
+  doi={10.1109/AEECT69724.2026.11657883}}
+
 
 
 @software{edgeStealthC2Artifact2026,
